@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Hire Setup Guide</title>
+    <!-- Include Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Include Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom class for the content to be hidden/shown */
+        .accordion-content {
+            display: none;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-content.open {
+            display: block;
+            max-height: 1000px; /* Set a large max-height for transition */
+        }
+        .chevron-icon {
+            transition: transform 0.3s ease;
+        }
+        .active .chevron-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+
+    <div class="max-w-3xl mx-auto bg-white p-6 sm:p-10 rounded-2xl shadow-xl">
+        <!-- Header Section -->
+        <h1 class="text-3xl font-bold text-gray-900 mb-2">New Sales Consultant Setup Guide</h1>
+        <p class="text-lg text-gray-600 mb-8">Interactive Onboarding Checklist (Calldrip, Webex, & CDK)</p>
+
+        <!-- Accordion Container -->
+        <div id="accordion-container" class="space-y-4">
+
+            <!-- Part 1: Create New User -->
+            <div class="accordion-item bg-white rounded-lg border border-gray-200" data-section="part1">
+                <button class="accordion-header w-full flex justify-between items-center p-5 text-left transition">
+                    <span class="text-xl font-semibold text-gray-800">Part 1: Create New User in Calldrip</span>
+                    <div class="flex items-center space-x-3">
+                        <span class="completion-badge hidden text-green-600">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </span>
+                        <span class="chevron-icon text-gray-500">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+                <div class="accordion-content p-6 border-t border-gray-200">
+                    <p class="text-gray-600 mb-5">First, you must create the user's profile in the Calldrip system.</p>
+                    <ul class="space-y-4 checklist">
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Navigate to <strong>Users</strong> in the top navigation bar.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click the <strong>"+Create"</strong> button.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Fill in the user's information:</label>
+                        </li>
+                        <ul class="space-y-3 ml-12">
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Username</strong> (e.g., JANE.DOE)</label>
+                            </li>
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Password</strong> (e.g., Calldrip123!)</label>
+                            </li>
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>First Name</strong> and <strong>Last Name</strong></label>
+                            </li>
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Email Address</strong></label>
+                            </li>
+                        </ul>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Assign the user to a <strong>Team</strong> (e.g., "New Team").</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click <strong>"Save"</strong>.</label>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Part 2: Purchase Number -->
+            <div class="accordion-item bg-white rounded-lg border border-gray-200" data-section="part2">
+                <button class="accordion-header w-full flex justify-between items-center p-5 text-left transition">
+                    <span class="text-xl font-semibold text-gray-800">Part 2: Purchase Number & Forward to Webex</span>
+                    <div class="flex items-center space-x-3">
+                        <span class="completion-badge hidden text-green-600">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </span>
+                        <span class="chevron-icon text-gray-500">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+                <div class="accordion-content p-6 border-t border-gray-200">
+                    <p class="text-gray-600 mb-5">This is the core step where you buy the consultant's new Calldrip number and point it to their Webex line.</p>
+                    <ul class="space-y-4 checklist">
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Navigate to <strong>Numbers</strong> in the left-hand menu.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click the <strong>"+Add"</strong> button.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Select <strong>"Get Started"</strong> under the <strong>Phone Number</strong> option.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">In the "Phone Number Setup-Source" screen, fill in the fields:</label>
+                        </li>
+                        <ul class="space-y-3 ml-12">
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Name:</strong> Enter the consultant's full name (e.g., Chris Hawkins).</label>
+                            </li>
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Send To:</strong> Select <strong>Existing Phone Number</strong>.</label>
+                            </li>
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Enter phone number...:</strong> Enter the consultant's <strong>Webex Number</strong> (e.g., 757-275-1230).</label>
+                            </li>
+                            <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Assign To User:</strong> Select the new user you created in Part 1.</label>
+                            </li>
+                        </ul>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Scroll to "Phone Number Setup - Search" and enter Area Code <strong>"757"</strong>, then click <strong>"Search"</strong>.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Select a new, available number from the list.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Scroll to "Inbox Settings" and set <strong>Inbox:</strong> to <strong>"Sales Widget"</strong>.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click <strong>"Submit"</strong> at the bottom.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">On the confirmation box, click <strong>"Purchase"</strong>.</label>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Part 3: Create Inbound Call Flow -->
+            <div class="accordion-item bg-white rounded-lg border border-gray-200" data-section="part3">
+                <button class="accordion-header w-full flex justify-between items-center p-5 text-left transition">
+                    <span class="text-xl font-semibold text-gray-800">Part 3: Create the Inbound Call Flow</span>
+                    <div class="flex items-center space-x-3">
+                        <span class="completion-badge hidden text-green-600">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </span>
+                        <span class="chevron-icon text-gray-500">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+                <div class="accordion-content p-6 border-t border-gray-200">
+                    <p class="text-gray-600 mb-5">Now that you have a new number, you must create the routing rules (the "Flow") for it.</p>
+                    <ul class="space-y-4 checklist">
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">In the left-hand menu, click <strong>Numbers</strong>, then select <strong>Flows</strong>.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click the <strong>"+Create"</strong> button.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Under "Final Destination," click <strong>"Select Option"</strong> and choose <strong>"Phone Number"</strong>.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">In the <strong>"Phone Number"</strong> text field, enter the consultant's <strong>Webex Number</strong> again.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click the <strong>"Settings"</strong> tab at the top.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Fill in the flow settings:</label>
+                        </li>
+                        <ul class="space-y-3 ml-12">
+                             <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Name:</strong> Enter the consultant's name (e.g., Chris Hawkins).</label>
+                            </li>
+                             <li class="flex items-start">
+                                <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                                <label class="ml-3 text-gray-700"><strong>Caller ID:</strong> Select <strong>"Caller's Number"</strong>.</label>
+                            </li>
+                        </ul>
+                         <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Scroll down to "Record Calls" and select <strong>"Record both sides of the conversation (dual party)"</strong>.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Toggle <strong>"Score Calls"</strong> and <strong>"AI Insights"</strong> to the <strong>On</strong> position (and select required scorecards).</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Scroll to "Integrations" and toggle <strong>"Eleads"</strong> to the <strong>On</strong> position.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Scroll to "Inbox Settings" and select <strong>"Sales Widget"</strong> from the <strong>Assign To Inbox</strong> dropdown.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click <strong>"SAVE"</strong> in the top-right corner.</label>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Part 4: Link Number to Flow -->
+            <div class="accordion-item bg-white rounded-lg border border-gray-200" data-section="part4">
+                <button class="accordion-header w-full flex justify-between items-center p-5 text-left transition">
+                    <span class="text-xl font-semibold text-gray-800">Part 4: Link the New Number to the New Flow</span>
+                    <div class="flex items-center space-x-3">
+                        <span class="completion-badge hidden text-green-600">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </span>
+                        <span class="chevron-icon text-gray-500">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+                <div class="accordion-content p-6 border-t border-gray-200">
+                    <p class="text-gray-600 mb-5">You have a number and a flow. Now you must link them together.</p>
+                    <ul class="space-y-4 checklist">
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Go back to <strong>Numbers</strong> in the left-hand menu.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Find the new consultant's number you just created.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click the <strong>Edit</strong> (pencil) icon on the right.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">In the "Send To" section, change the selection from "Existing Phone Number" to <strong>"Flow"</strong>.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">From the <strong>"Select an existing flow..."</strong> dropdown, choose the flow you just made (e.g., "Chris Hawkins").</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click <strong>"Submit"</strong> to save the change.</label>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Part 5: Link to CDK (Eleads) -->
+            <div class="accordion-item bg-white rounded-lg border border-gray-200" data-section="part5">
+                <button class="accordion-header w-full flex justify-between items-center p-5 text-left transition">
+                    <span class="text-xl font-semibold text-gray-800">Part 5: Link Calldrip User to CDK (Eleads)</span>
+                    <div class="flex items-center space-x-3">
+                        <span class="completion-badge hidden text-green-600">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </span>
+                        <span class="chevron-icon text-gray-500">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </span>
+                    </div>
+                </button>
+                <div class="accordion-content p-6 border-t border-gray-200">
+                    <p class="text-gray-600 mb-5">This is the final step to ensure all activity is tracked in the CRM.</p>
+                    <ul class="space-y-4 checklist">
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">In Calldrip, go to the <strong>Users</strong> section.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click on the new user's profile.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Scroll down to the <strong>"Integrations info"</strong> section.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Find and <strong>copy the "Calldrip ID"</strong> (e.g., 39598).</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Switch to your <strong>CDK (Eleads)</strong> tab.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Navigate to <strong>"CRM Setup"</strong> and then <strong>"Personnel"</strong>.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Find and click on the new consultant's profile.</label>
+                        </li>
+                         <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">In the "Add/Edit Personnel" screen, find the <strong>"Employee Numbers"</strong> section.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">In the text field (next to "Phone ID"), <strong>paste the Calldrip ID</strong> you copied.</label>
+                        </li>
+                        <li class="flex items-start">
+                            <input type="checkbox" class="h-5 w-5 rounded text-blue-600 border-gray-300 mt-1">
+                            <label class="ml-3 text-gray-700">Click <strong>"Save"</strong> in CDK.</label>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer Button -->
+        <div class="mt-10 text-center">
+            <button id="reset-btn" class="bg-red-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-red-700 transition shadow-md">
+                Reset Progress
+            </button>
+        </div>
+
+    </div>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const accordionContainer = document.getElementById('accordion-container');
+            const allCheckboxes = document.querySelectorAll('.checklist input[type="checkbox"]');
+            const resetButton = document.getElementById('reset-btn');
+
+            // Accordion functionality
+            accordionContainer.addEventListener('click', function (e) {
+                const header = e.target.closest('.accordion-header');
+                if (!header) return;
+
+                const item = header.closest('.accordion-item');
+                const content = item.querySelector('.accordion-content');
+                const wasOpen = content.classList.contains('open');
+
+                // Close all other items
+                document.querySelectorAll('.accordion-item').forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.querySelector('.accordion-content').classList.remove('open');
+                        otherItem.querySelector('.accordion-content').style.maxHeight = null;
+                        otherItem.querySelector('.accordion-header').classList.remove('active', 'bg-blue-600', 'text-white');
+                        otherItem.querySelector('.accordion-header').classList.add('bg-gray-100');
+                    }
+                });
+
+                // Open/close the clicked item
+                if (!wasOpen) {
+                    content.classList.add('open');
+                    content.style.maxHeight = content.scrollHeight + 'px'; // Set max-height for transition
+                    header.classList.add('active', 'bg-blue-600', 'text-white');
+                    header.classList.remove('bg-gray-100');
+                } else {
+                    content.classList.remove('open');
+                    content.style.maxHeight = null;
+                    header.classList.remove('active', 'bg-blue-600', 'text-white');
+                    header.classList.add('bg-gray-100');
+                }
+            });
+
+            // Checkbox/completion logic
+            allCheckboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', updateCompletionStatus);
+            });
+
+            function updateCompletionStatus() {
+                document.querySelectorAll('.accordion-item').forEach(item => {
+                    const section = item.dataset.section;
+                    const checklist = item.querySelector('.checklist');
+                    if (!checklist) return;
+
+                    const checkboxes = checklist.querySelectorAll('input[type="checkbox"]');
+                    const allChecked = Array.from(checkboxes).every(cb => cb.checked);
+                    const badge = item.querySelector('.completion-badge');
+
+                    if (allChecked) {
+                        badge.classList.remove('hidden');
+                    } else {
+                        badge.classList.add('hidden');
+                    }
+                });
+            }
+
+            // Reset button functionality
+            resetButton.addEventListener('click', function () {
+                allCheckboxes.forEach(checkbox => {
+                    checkbox.checked = false;
+                });
+                document.querySelectorAll('.completion-badge').forEach(badge => {
+                    badge.classList.add('hidden');
+                });
+                document.querySelectorAll('.accordion-content').forEach(content => {
+                    content.classList.remove('open');
+                    content.style.maxHeight = null;
+                });
+                document.querySelectorAll('.accordion-header').forEach(header => {
+                    header.classList.remove('active', 'bg-blue-600', 'text-white');
+                    header.classList.add('bg-gray-100');
+                });
+            });
+
+            // Initial check on load (e.g., if browser cached checks)
+            updateCompletionStatus();
+        });
+    </script>
+
+</body>
+</html>
